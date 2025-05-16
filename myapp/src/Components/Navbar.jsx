@@ -8,7 +8,7 @@ import PropTypes from 'prop-types';
 
 function NavScrollExample(props) {
   return (
-    <Navbar expand="lg" className="bg-dark text-danger">
+    <Navbar expand="lg" className="bg-dark text-danger" bg="dark" data-bs-theme="dark">
       <Container fluid>
         <Navbar.Brand href="#">Mohammad Abdul Hamid Saqibi</Navbar.Brand>
         <Navbar.Toggle aria-controls="navbarScroll" />
@@ -41,7 +41,7 @@ function NavScrollExample(props) {
               className="me-2"
               aria-label="Search"
             />
-            <Button variant="outline-success">Search</Button>
+            <Button variant="outline-primary">Search</Button>
           </Form>
         </Navbar.Collapse>
       </Container>

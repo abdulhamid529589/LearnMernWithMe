@@ -17,13 +17,13 @@ function TextControlsExample(props) {
 
     const [text, setText] = useState("Enter text here");
     useEffect(() => {
-        setText('new text');
+        setText('Mohammad Abdul Hamid');
     }, []);     // Correct way to change text
   return (
     <>
     <div>
         <Form>
-            <h1>{props.yourmind}</h1>
+            <h1 className='my-4'>{props.yourmind}</h1>
         <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
             <Form.Label>{props.title}</Form.Label>
             <Form.Control as="textarea" rows={6} value={text} onChange={handleOnChange}/>
