@@ -1,0 +1,21 @@
+const express = require("express");
+const mongoose = require("mongoose");
+const app = express();
+
+// Middleware
+app.use(express.json());
+
+// ✅ MongoDB connection
+mongoose.connect("mongodb://abdul529589:patanehi@localhost:27017/?authSource=admin", {
+  useNewUrlParser: true,
+  useUnifiedTopology: true,
+})
+.then(() => console.log("✅ Connected to MongoDB"))
+.catch((err) => console.error("❌ MongoDB connection error:", err));
+
+// Example Route
+app.get("/", (req, res) => {
+  res.send("MongoDB + Express connected successfully!");
+});
+
+app.listen(3000, () => console.log("🚀 Server running on port 3000"));

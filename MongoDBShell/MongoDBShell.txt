@@ -1,0 +1,1 @@
+sudo docker exec -it mongodb mongo -u abdul529589 -p patanehi --authenticationDatabase admin
